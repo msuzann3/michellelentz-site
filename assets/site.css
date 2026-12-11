@@ -791,6 +791,11 @@ p {
   white-space: nowrap;
 }
 
+.presentation-card > .actions {
+  align-items: center;
+  margin-top: 0;
+}
+
 .archive-list {
   columns: 2;
   gap: 2rem;
