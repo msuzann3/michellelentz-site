@@ -2,6 +2,19 @@
 
 Use this file to keep Codex sessions in sync across laptops. Add a dated entry after each meaningful editing session, with a short summary and exact files changed.
 
+## 2026-12-11
+
+Added a read-only, seven-tab view of the AI Learning Opportunities matrix to the Learning Intake Triage Workflow case study. It shows proposed workflows, anticipated impact, approaches, and pilot timing. Used a generic client description in the case study and Portfolio card and moved the case study to `/work/learning-intake-triage/`, with a redirect for existing links.
+
+Files changed:
+
+- `work/index.html`
+- `work/learning-intake-triage/index.html`
+- `work/learning-intake-triage/opportunities/`
+- `work/visa-learning-intake/index.html`
+- `README.md`
+- `CHANGELOG.md`
+
 ## 2026-10-15 — Hero proportions
 
 Reduced hero headline sizes and enlarged the existing illustrated avatar to balance text and illustration on Home, Portfolio, Speaking, Writing, and Technical Writing. Shared page avatars now allow 260px width on desktop and 160px on stacked layouts. Preserved the approved image and all copy.

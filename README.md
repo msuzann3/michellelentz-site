@@ -22,7 +22,8 @@ The project was recovered from a Netlify deploy ZIP and then refined in Codex. K
 - `resume/index.html` - About page
 - `resume/technical-writer-editor-resume.pdf` - Focused technical writing and editing resume
 - `work/index.html` - Portfolio page and samples; public route remains `/work/`
-- `work/visa-learning-intake/index.html` - Learning Intake Triage Workflow design case study
+- `work/learning-intake-triage/index.html` - Learning Intake Triage Workflow design case study for a financial services client
+- `work/learning-intake-triage/opportunities/` - Read-only view of the seven agent opportunity sheets, with anonymized visible cell values
 - `work/ai-academy/index.html` - Enterprise AI Academy case study and layered learning pyramid
 - `work/vinyl-curator/index.html` - Vinyl Curator capstone introduction: customer and owner experiences, front end, server, Firebase back end, and prototype limits
 - `work/ai-decision-tools/index.html` - AI Suitability & Automation Prioritization case study and scoring methodology

@@ -1,0 +1,60 @@
+.opportunities-page { padding-top: 2.5rem; }
+.opportunities-page h1 { margin-bottom: .6rem; }
+.opportunities-page .lede { max-width: 66ch; }
+.opportunity-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+.opportunity-tabs button {
+  background: white;
+  border: 1px solid #a8bbd0;
+  border-radius: .5rem;
+  color: #0d1b35;
+  cursor: pointer;
+  font: inherit;
+  padding: .45rem .8rem;
+}
+.opportunity-tabs button[aria-pressed="true"] { background: #0d1b35; border-color: #0d1b35; color: white; }
+.opportunity-toolbar { align-items: end; display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
+.opportunity-toolbar label { display: grid; font-weight: 600; gap: .25rem; }
+.opportunity-toolbar input {
+  border: 1px solid #a8bbd0;
+  border-radius: .4rem;
+  color: #0d1b35;
+  font: inherit;
+  padding: .45rem .7rem;
+}
+#opportunity-count, #opportunity-scroll-hint { margin: .65rem 0; }
+.opportunity-scroll { border: 1px solid #b9c8da; border-radius: .5rem; max-height: min(66vh, 42rem); overflow: auto; }
+.opportunity-scroll table { border-collapse: separate; border-spacing: 0; color: #0d1b35; width: max-content; }
+.opportunity-scroll :is(th, td) {
+  border-bottom: 1px solid #d9e2ee;
+  border-right: 1px solid #d9e2ee;
+  max-width: 19rem;
+  min-width: 14rem;
+  overflow-wrap: anywhere;
+  padding: .8rem;
+  text-align: left;
+  vertical-align: top;
+  white-space: pre-line;
+}
+.opportunity-scroll thead th { background: #0d1b35; color: white; position: sticky; top: 0; z-index: 2; }
+.opportunity-scroll :is(th, td).compact { min-width: 7rem; max-width: 10rem; }
+.opportunity-scroll tbody tr { --row-fill: white; }
+.opportunity-scroll tbody tr:nth-child(even) { --row-fill: #eff6ff; }
+.opportunity-scroll tbody :is(th, td) { background: var(--row-fill); }
+.opportunity-scroll tr > :first-child {
+  box-shadow: 2px 0 3px #0d1b3520;
+  left: 0;
+  max-width: 12rem;
+  min-width: 10rem;
+  position: sticky;
+  z-index: 1;
+}
+.opportunity-scroll thead tr > :first-child { z-index: 3; }
+.opportunity-legend { margin: 1rem 0; max-width: 75ch; }
+.opportunity-legend summary { cursor: pointer; font-weight: 600; }
+.opportunity-legend dl { margin: .5rem 0 1rem; }
+.opportunity-legend dd { margin: 0 0 .65rem; }
+.opportunity-legend dt { font-weight: 600; }
+@media (max-width: 680px) {
+  .opportunity-scroll tr > :first-child { min-width: 7rem; max-width: 8rem; }
+  .opportunity-scroll :is(th, td) { padding: .55rem; }
+}
