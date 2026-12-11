@@ -4,6 +4,20 @@ Use this file to keep Codex sessions in sync across laptops. Add a dated entry a
 
 ## 2026-12-11
 
+Added the Workflow Deconstruction Playbook and its AI Learning Alliance webinar slides and working templates to Featured Writing. The four-card grid places the playbook after the TD at Work guide and before the Training Magazine article. The portfolio PDF copies use the approved attribution edits.
+
+Files changed:
+
+- `writing/index.html`
+- `writing/workflow-deconstruction/playbook.pdf`
+- `writing/workflow-deconstruction/presentation.pdf`
+- `writing/workflow-deconstruction/templates.pdf`
+- `assets/site.css`
+- `README.md`
+- `CHANGELOG.md`
+
+## 2026-12-11
+
 Added a read-only, seven-tab view of the AI Learning Opportunities matrix to the Learning Intake Triage Workflow case study. It shows proposed workflows, anticipated impact, approaches, and pilot timing. Used a generic client description in the case study and Portfolio card and moved the case study to `/work/learning-intake-triage/`, with a redirect for existing links.
 
 Files changed:

@@ -453,7 +453,8 @@ p {
   margin-top: 2.4rem;
 }
 
-.featured-case-grid {
+.featured-case-grid,
+.featured-writing-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
