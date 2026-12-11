@@ -4,6 +4,16 @@ Use this file to keep Codex sessions in sync across laptops. Add a dated entry a
 
 ## 2026-12-11
 
+Matched the Go1 Event and Recording buttons on the Design Thinking for AI card to the rounded buttons used elsewhere on Speaking.
+Renamed the Hone Masterclass button to Event.
+
+Files changed:
+
+- `speaking/index.html`
+- `CHANGELOG.md`
+
+## 2026-12-11
+
 Added the November 10 AI Learning Alliance webinar to Featured & Recent on Speaking, with rounded buttons linking to the original Zoom listing and the Workflow Deconstruction Playbook resources in Writing.
 
 Files changed:
